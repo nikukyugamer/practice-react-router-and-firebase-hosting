@@ -16,7 +16,7 @@ importers:
         version: 8.5.4(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)(typescript@7.0.2)
       isbot:
         specifier: ^5.1.27
-        version: 5.2.5
+        version: 5.2.6
       react:
         specifier: ^19.1.0
         version: 19.3.1
@@ -1858,6 +1858,10 @@ packages:
 
   isbot@5.2.5:
     resolution: {integrity: sha512-gspMa/NLiRYqjwiqbvtnUdqNTkeERrELY3L8ZmVmpqiX0k28zyu9mrMYNNQACbhUhIVaD4kVlTmoCIb0/9FUFA==}
+    engines: {node: '>=18'}
+
+  isbot@5.2.6:
+    resolution: {integrity: sha512-o2QvNgpEkbUBUiFaQ0rJyFV4ZArNNFalAFqbK0fKMLAs4icBnDYZQGpwF1jg4IkwlTE6DVcFSJBg9SnXS4fNWw==}
     engines: {node: '>=18'}
 
   isexe@2.0.0:
@@ -5008,6 +5012,8 @@ snapshots:
   isarray@1.0.0: {}
 
   isbot@5.2.5: {}
+
+  isbot@5.2.6: {}
 
   isexe@2.0.0: {}
 
